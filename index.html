@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="JVM Traders — Siwan's most trusted wholesale and retail book supplier for 20+ years. School books, competitive exam guides, devotional books, children's books, novels and stationery. B2B and B2C supply. Krishna Compound, Station Road, Siwan, Bihar 841226."/>
+<meta name="keywords" content="JVM Traders, books Siwan, book shop Bihar, wholesale books, school books Siwan, NCERT books Bihar, bulk book supply, B2B books Bihar"/>
+<meta property="og:title" content="JVM Traders — Books & Stationery Wholesale | Siwan Bihar"/>
+<meta property="og:description" content="Siwan's most trusted wholesale and retail book supplier for 20+ years. B2B supply to schools, colleges, small shops. B2C retail for students."/>
+<title>JVM Traders — Books &amp; Stationery Wholesale | Siwan, Bihar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --navy:#0c1a35;
+  --navy2:#0f2347;
+  --navy3:#162d57;
+  --amber:#f5a623;
+  --amber2:#ffc453;
+  --amber3:#ffe0a0;
+  --white:#ffffff;
+  --offwhite:#f7f4ee;
+  --slate:#8a9bbf;
+  --border:rgba(245,166,35,.22);
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;font-weight:400;background:var(--offwhite);color:var(--navy);overflow-x:hidden}
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--navy)}
+::-webkit-scrollbar-thumb{background:var(--amber);border-radius:3px}
+
+/* ── NAV ── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:9999;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 60px;height:68px;
+  background:var(--navy);
+  border-bottom:2.5px solid var(--amber);
+}
+.nav-logo{display:flex;align-items:center;gap:11px;text-decoration:none;cursor:pointer}
+.nav-logo-icon{width:36px;height:36px;background:var(--amber);display:flex;align-items:center;justify-content:center;font-size:1rem;border-radius:4px;flex-shrink:0}
+.nav-logo-text{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:700;color:var(--white)}
+.nav-logo-text span{color:var(--amber)}
+.nav-links{display:flex;gap:0;list-style:none}
+.nav-links a{
+  color:rgba(255,255,255,.72);text-decoration:none;
+  font-size:.8rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;
+  padding:0 16px;height:68px;display:flex;align-items:center;
+  border-bottom:3px solid transparent;cursor:pointer;
+  transition:color .2s,border-color .2s;
+}
+.nav-links a:hover{color:var(--amber);border-color:var(--amber)}
+.nav-actions{display:flex;gap:10px;align-items:center}
+.nav-phone{color:var(--amber);font-size:.82rem;font-weight:700;text-decoration:none;letter-spacing:.03em;white-space:nowrap}
+.btn-nav{
+  background:var(--amber);color:var(--navy);
+  padding:8px 18px;font-size:.77rem;font-weight:700;
+  letter-spacing:.07em;text-transform:uppercase;
+  text-decoration:none;border-radius:3px;cursor:pointer;
+  border:none;transition:background .2s;white-space:nowrap;
+}
+.btn-nav:hover{background:var(--amber2)}
+
+/* ── HERO ── */
+#hero{
+  min-height:100vh;background:var(--navy);
+  position:relative;overflow:hidden;
+  display:grid;grid-template-columns:1fr 1fr;
+  align-items:center;padding:100px 60px 60px;
+  gap:40px;
+}
+.hero-bg-circle1{position:absolute;width:650px;height:650px;border-radius:50%;background:radial-gradient(circle,rgba(245,166,35,.13) 0%,transparent 70%);right:-150px;top:-180px;pointer-events:none}
+.hero-bg-circle2{position:absolute;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(245,166,35,.07) 0%,transparent 70%);left:5%;bottom:-100px;pointer-events:none}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:60px 60px;pointer-events:none}
+
+.hero-left{position:relative;z-index:2;animation:fadeUp .8s .15s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:translateY(0)}}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:9px;
+  background:rgba(245,166,35,.14);border:1px solid rgba(245,166,35,.38);
+  color:var(--amber2);padding:7px 15px;border-radius:40px;
+  font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  margin-bottom:26px;
+}
+.badge-dot{width:7px;height:7px;border-radius:50%;background:var(--amber);animation:blink 1.8s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
+.hero-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2.6rem,4.8vw,4.6rem);
+  font-weight:900;line-height:1.06;color:var(--white);margin-bottom:16px;
+}
+.hero-title .amber{color:var(--amber)}
+.hero-title .muted{color:rgba(255,255,255,.65);font-style:italic}
+.hero-sub{font-size:1rem;line-height:1.82;color:rgba(255,255,255,.62);max-width:490px;margin-bottom:38px}
+.hero-sub strong{color:var(--amber2);font-weight:600}
+.hero-ctas{display:flex;gap:13px;flex-wrap:wrap;margin-bottom:46px}
+.btn-hero-primary{
+  background:var(--amber);color:var(--navy);
+  padding:13px 28px;font-weight:700;font-size:.88rem;
+  letter-spacing:.05em;text-transform:uppercase;
+  text-decoration:none;border-radius:4px;cursor:pointer;
+  border:2px solid var(--amber);
+  transition:all .2s;display:inline-flex;align-items:center;gap:7px;
+}
+.btn-hero-primary:hover{background:var(--amber2);border-color:var(--amber2);transform:translateY(-2px);box-shadow:0 8px 22px rgba(245,166,35,.32)}
+.btn-hero-secondary{
+  background:transparent;color:var(--white);
+  padding:13px 28px;font-weight:600;font-size:.88rem;
+  letter-spacing:.05em;text-transform:uppercase;
+  text-decoration:none;border:2px solid rgba(255,255,255,.28);border-radius:4px;cursor:pointer;
+  transition:all .2s;
+}
+.btn-hero-secondary:hover{border-color:var(--amber);color:var(--amber);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:0;border:1px solid rgba(245,166,35,.22);border-radius:8px;overflow:hidden;max-width:440px}
+.hstat{flex:1;padding:16px 18px;border-right:1px solid rgba(245,166,35,.18);text-align:center}
+.hstat:last-child{border-right:none}
+.hstat-num{font-family:'Playfair Display',serif;font-size:1.7rem;font-weight:700;color:var(--amber);line-height:1}
+.hstat-label{font-size:.68rem;color:var(--slate);letter-spacing:.05em;text-transform:uppercase;margin-top:3px}
+
+.hero-right{position:relative;z-index:2;display:flex;justify-content:center;align-items:center;animation:fadeUp .8s .35s ease both}
+.hero-cards-wrap{position:relative;width:400px;height:420px}
+.hvc{
+  position:absolute;border-radius:14px;
+  display:flex;flex-direction:column;justify-content:flex-end;
+  padding:18px;overflow:hidden;
+  box-shadow:0 18px 50px rgba(0,0,0,.45);
+}
+.hvc1{width:215px;height:270px;background:linear-gradient(155deg,#1e3c72,#2a5298);top:0;left:0;transform:rotate(-6deg)}
+.hvc2{width:195px;height:255px;background:linear-gradient(155deg,#7b2a2a,#b83232);top:55px;left:135px;transform:rotate(4deg)}
+.hvc3{width:178px;height:235px;background:linear-gradient(155deg,#1a4a1a,#2d7a2d);top:25px;left:75px;transform:rotate(-1deg)}
+.hvc-ico{font-size:2.8rem;position:absolute;top:18px;left:50%;transform:translateX(-50%)}
+.hvc-cat{font-size:.65rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.hvc-name{font-family:'Playfair Display',serif;font-size:.9rem;color:#fff;margin-top:2px;line-height:1.3}
+.hvc-float{
+  position:absolute;right:-18px;bottom:75px;
+  background:var(--amber);color:var(--navy);
+  padding:11px 18px;border-radius:8px;
+  font-weight:700;font-size:.82rem;text-align:center;
+  box-shadow:0 8px 22px rgba(245,166,35,.5);
+  animation:float 3s ease-in-out infinite;
+}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.hvc-float small{display:block;font-size:.65rem;font-weight:500;opacity:.75;margin-top:1px}
+
+/* ── TRUST BAR ── */
+.trust-bar{
+  background:var(--amber);padding:13px 60px;
+  display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap;
+}
+.trust-item{display:flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;color:var(--navy);letter-spacing:.06em;text-transform:uppercase}
+
+/* ── COMMON ── */
+.wrap{max-width:1200px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin-bottom:12px}
+.eyebrow::before{content:'';width:22px;height:2px;background:var(--amber)}
+h2.sec{font-family:'Playfair Display',serif;font-size:clamp(1.9rem,3vw,2.9rem);font-weight:700;line-height:1.15;margin-bottom:16px}
+h2.sec em{font-style:italic;color:var(--amber)}
+.lead{font-size:.97rem;line-height:1.82;color:rgba(12,26,53,.6);max-width:540px}
+
+/* ── AUDIENCES ── */
+#audiences{background:var(--navy);padding:86px 60px}
+.aud-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-top:46px;border:2.5px solid var(--amber);border-radius:12px;overflow:hidden}
+.aud-card{background:rgba(255,255,255,.04);padding:40px 32px;position:relative;overflow:hidden;transition:background .25s}
+.aud-card::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--amber),var(--amber2));transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.aud-card:hover{background:rgba(245,166,35,.07)}
+.aud-card:hover::after{transform:scaleX(1)}
+.aud-card:nth-child(2){border-left:1px solid rgba(255,255,255,.08)}
+.aud-card:nth-child(3),.aud-card:nth-child(4){border-top:1px solid rgba(255,255,255,.08)}
+.aud-card:nth-child(4){border-left:1px solid rgba(255,255,255,.08)}
+.aud-ico{width:54px;height:54px;border-radius:10px;background:rgba(245,166,35,.14);border:1px solid rgba(245,166,35,.28);display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:18px}
+.aud-title{font-family:'Playfair Display',serif;font-size:1.45rem;font-weight:700;color:var(--white);margin-bottom:9px}
+.aud-desc{font-size:.9rem;line-height:1.75;color:var(--slate);margin-bottom:18px}
+.aud-tag{display:inline-block;background:rgba(245,166,35,.14);color:var(--amber2);font-size:.68rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;padding:4px 11px;border-radius:20px;border:1px solid rgba(245,166,35,.28)}
+
+/* ── CATEGORIES ── */
+#categories{padding:86px 60px;background:var(--offwhite)}
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.cat-card{background:var(--white);border:1.5px solid rgba(12,26,53,.09);border-radius:10px;padding:30px 24px;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.cat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--amber),var(--amber2))}
+.cat-card:hover{transform:translateY(-5px);box-shadow:0 14px 44px rgba(12,26,53,.11);border-color:rgba(245,166,35,.5)}
+.cat-ico{font-size:2.3rem;margin-bottom:14px}
+.cat-name{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;color:var(--navy);margin-bottom:7px}
+.cat-desc{font-size:.86rem;line-height:1.7;color:rgba(12,26,53,.58)}
+
+/* ── PARTNERSHIP ── */
+#partnership{background:var(--navy);overflow:hidden}
+.partner-top{
+  background:linear-gradient(130deg,var(--navy) 0%,var(--navy3) 65%,#1a3068 100%);
+  padding:76px 60px 68px;border-bottom:3px solid var(--amber);
+  position:relative;overflow:hidden;
+}
+.partner-top::before{content:'';position:absolute;right:-80px;top:-80px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(245,166,35,.11) 0%,transparent 70%);pointer-events:none}
+.pt-inner{display:flex;align-items:flex-start;justify-content:space-between;gap:36px;flex-wrap:wrap}
+.pt-content{max-width:610px;position:relative;z-index:2}
+.pt-content .lead{color:var(--slate);max-width:100%;margin-top:10px}
+.pt-cta-card{
+  position:relative;z-index:2;
+  background:var(--amber);border-radius:12px;
+  padding:30px 26px;min-width:250px;flex-shrink:0;
+  text-align:center;box-shadow:0 18px 46px rgba(245,166,35,.32);
+}
+.ptc-label{font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(12,26,53,.65);margin-bottom:7px}
+.ptc-phone{font-family:'Playfair Display',serif;font-size:1.85rem;font-weight:700;color:var(--navy);margin-bottom:5px;text-decoration:none;display:block}
+.ptc-sub{font-size:.78rem;color:rgba(12,26,53,.6);margin-bottom:18px;line-height:1.5}
+.ptc-btn{display:block;background:var(--navy);color:var(--amber);padding:11px;border-radius:6px;text-decoration:none;font-weight:700;font-size:.82rem;letter-spacing:.05em;text-transform:uppercase;transition:background .2s}
+.ptc-btn:hover{background:var(--navy2)}
+.ptc-addr{margin-top:14px;padding-top:13px;border-top:1px solid rgba(12,26,53,.14);font-size:.74rem;color:rgba(12,26,53,.6);line-height:1.65}
+
+.partner-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.07)}
+.pc{background:rgba(12,26,53,.5);padding:38px 30px;transition:background .25s}
+.pc:hover{background:rgba(245,166,35,.07)}
+.pc-n{font-family:'Playfair Display',serif;font-size:3.2rem;font-weight:700;color:rgba(245,166,35,.18);line-height:1;margin-bottom:16px}
+.pc-ico{font-size:1.9rem;margin-bottom:14px}
+.pc-title{font-family:'Playfair Display',serif;font-size:1.28rem;font-weight:700;color:var(--white);margin-bottom:9px}
+.pc-desc{font-size:.86rem;line-height:1.75;color:var(--slate)}
+.pc-list{list-style:none;margin-top:14px;display:flex;flex-direction:column;gap:6px}
+.pc-list li{font-size:.82rem;color:var(--slate);display:flex;align-items:flex-start;gap:7px}
+.pc-list li::before{content:'→';color:var(--amber);font-weight:700;flex-shrink:0}
+
+/* ── BOOKS ── */
+#books{background:var(--white);padding:86px 60px}
+.books-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+.book-card{border-radius:10px;overflow:hidden;border:1.5px solid rgba(12,26,53,.09);background:var(--white);transition:transform .25s,box-shadow .25s}
+.book-card:hover{transform:translateY(-5px);box-shadow:0 18px 46px rgba(12,26,53,.11)}
+.book-cover{height:175px;display:flex;align-items:center;justify-content:center;font-size:3.3rem;position:relative}
+.bc1{background:linear-gradient(135deg,#0f3460,#16213e)}
+.bc2{background:linear-gradient(135deg,#6b1a1a,#2d0000)}
+.bc3{background:linear-gradient(135deg,#1a4a1a,#0d2b0d)}
+.bc4{background:linear-gradient(135deg,#4a2a00,#2b1800)}
+.bc5{background:linear-gradient(135deg,#2a0a4a,#180030)}
+.bc6{background:linear-gradient(135deg,#003a4a,#001f2b)}
+.bk-badge{position:absolute;top:11px;left:11px;background:var(--amber);color:var(--navy);font-size:.62rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:3px 9px;border-radius:3px}
+.book-info{padding:18px 20px}
+.book-cat{font-size:.68rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--amber);margin-bottom:5px}
+.book-title{font-family:'DM Serif Display',serif;font-size:1rem;color:var(--navy);margin-bottom:3px;line-height:1.35}
+.book-author{font-size:.8rem;color:rgba(12,26,53,.5);margin-bottom:12px}
+.book-price{font-size:1rem;font-weight:700;color:var(--amber)}
+
+/* ── ABOUT ── */
+#about{background:var(--offwhite);padding:86px 60px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.about-vis{position:relative}
+.about-box{width:100%;aspect-ratio:5/4;background:linear-gradient(135deg,var(--navy),var(--navy3));border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:9rem;position:relative;overflow:hidden;box-shadow:0 28px 70px rgba(12,26,53,.22)}
+.about-box::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 65% 30%,rgba(245,166,35,.16),transparent 55%)}
+.about-badge{position:absolute;bottom:-18px;right:-18px;background:var(--amber);color:var(--navy);border-radius:10px;padding:16px 22px;text-align:center;box-shadow:0 10px 28px rgba(245,166,35,.38)}
+.ab-num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;line-height:1}
+.ab-label{font-size:.68rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;margin-top:2px}
+.about-text{font-size:.97rem;line-height:1.85;color:rgba(12,26,53,.68);margin-bottom:20px}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.pillar{background:var(--white);border-radius:8px;padding:16px 14px;border:1px solid rgba(12,26,53,.08);transition:border-color .2s,box-shadow .2s}
+.pillar:hover{border-color:var(--amber);box-shadow:0 4px 14px rgba(245,166,35,.13)}
+.p-ico{font-size:1.3rem;margin-bottom:7px}
+.p-title{font-size:.75rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--amber);margin-bottom:4px}
+.p-text{font-size:.8rem;color:rgba(12,26,53,.58);line-height:1.55}
+
+/* ── TESTIMONIALS ── */
+#testimonials{background:var(--navy);padding:86px 60px}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.testi-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:30px 26px;transition:border-color .25s,transform .25s,background .25s}
+.testi-card:hover{border-color:var(--amber);transform:translateY(-4px);background:rgba(245,166,35,.06)}
+.stars{color:var(--amber);font-size:.82rem;letter-spacing:3px;margin-bottom:13px}
+.testi-qmark{font-family:'Playfair Display',serif;font-size:3.8rem;color:rgba(245,166,35,.32);line-height:.75;margin-bottom:8px}
+.testi-text{font-size:.9rem;line-height:1.8;color:rgba(255,255,255,.68);margin-bottom:22px;font-style:italic}
+.testi-author{display:flex;align-items:center;gap:11px}
+.testi-av{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--amber),#e67e22);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:.95rem;font-weight:700;color:var(--navy);flex-shrink:0}
+.testi-name{font-size:.88rem;font-weight:600;color:var(--white)}
+.testi-role{font-size:.73rem;color:var(--slate)}
+
+/* ── HOURS ── */
+#hours{background:var(--white);padding:80px 60px}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.hours-table{margin-top:28px;border-radius:10px;overflow:hidden;border:1.5px solid rgba(12,26,53,.1)}
+.h-row{display:flex;justify-content:space-between;align-items:center;padding:13px 18px;border-bottom:1px solid rgba(12,26,53,.07);background:var(--white);transition:background .2s}
+.h-row:last-child{border-bottom:none}
+.h-row:hover{background:var(--offwhite)}
+.h-row.today{background:rgba(245,166,35,.09);border-left:4px solid var(--amber);padding-left:14px}
+.h-day{font-size:.86rem;font-weight:600;color:var(--navy);display:flex;align-items:center;gap:8px}
+.h-row.today .h-day{color:#b37000}
+.today-pill{background:var(--amber);color:var(--navy);font-size:.6rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;padding:2px 7px;border-radius:20px}
+.h-time{font-size:.83rem;color:rgba(12,26,53,.52)}
+.h-row.today .h-time{color:var(--navy);font-weight:600}
+.hours-note{margin-top:22px;padding:18px 20px;background:rgba(245,166,35,.08);border:1.5px solid rgba(245,166,35,.28);border-radius:8px;font-size:.85rem;color:rgba(12,26,53,.68);line-height:1.65}
+.hours-note strong{color:#b37000}
+.call-box{background:var(--navy);border-radius:14px;padding:34px 30px;text-align:center}
+.cb-label{font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);margin-bottom:13px}
+.cb-phone{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:var(--amber);text-decoration:none;display:block;margin-bottom:9px;transition:color .2s}
+.cb-phone:hover{color:var(--amber2)}
+.cb-sub{font-size:.83rem;color:var(--slate);line-height:1.65;margin-bottom:22px}
+.cb-cta{display:inline-block;background:var(--amber);color:var(--navy);padding:11px 26px;border-radius:6px;text-decoration:none;font-weight:700;font-size:.83rem;letter-spacing:.05em;text-transform:uppercase;transition:background .2s}
+.cb-cta:hover{background:var(--amber2)}
+.cb-addr{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.09);font-size:.81rem;color:var(--slate);line-height:1.8;text-align:left}
+.cb-addr span{color:var(--amber2);font-weight:600}
+.cb-addr a{color:var(--amber);text-decoration:none}
+.cb-addr a:hover{text-decoration:underline}
+
+/* ── MAP ── */
+#map{background:var(--offwhite);padding:80px 60px}
+.map-head{text-align:center;margin-bottom:40px}
+.map-head .eyebrow{justify-content:center}
+.map-head .eyebrow::before{display:none}
+.map-head h2.sec{text-align:center}
+.map-head p{text-align:center;font-size:.93rem;color:rgba(12,26,53,.58);margin-top:4px}
+.map-container{max-width:1080px;margin:0 auto;border-radius:14px;overflow:hidden;border:3px solid var(--amber);box-shadow:0 18px 54px rgba(12,26,53,.14)}
+.map-container iframe{width:100%;height:440px;border:none;display:block}
+.map-bar{background:var(--navy);padding:18px 28px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+.mbar-item{display:flex;align-items:center;gap:8px;font-size:.82rem;color:rgba(255,255,255,.72)}
+.mbar-item strong{color:var(--amber)}
+.mbar-btn{background:var(--amber);color:var(--navy);padding:9px 18px;border-radius:5px;text-decoration:none;font-weight:700;font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap;transition:background .2s}
+.mbar-btn:hover{background:var(--amber2)}
+
+/* ── FOOTER ── */
+footer{background:#06101f;padding:56px 60px 26px;border-top:3px solid var(--amber)}
+.footer-grid{display:grid;grid-template-columns:2.2fr 1fr 1fr 1.3fr;gap:44px;margin-bottom:44px}
+.f-brand-name{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;color:var(--amber);margin-bottom:5px}
+.f-brand-tag{font-style:italic;color:var(--slate);font-size:.86rem;margin-bottom:12px}
+.f-brand-desc{font-size:.82rem;line-height:1.75;color:rgba(255,255,255,.38);max-width:290px}
+.f-col-title{font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--amber);margin-bottom:16px}
+.f-links{list-style:none;display:flex;flex-direction:column;gap:8px}
+.f-links a{color:rgba(255,255,255,.48);text-decoration:none;font-size:.83rem;transition:color .2s;cursor:pointer}
+.f-links a:hover{color:var(--amber)}
+.f-contact-row{display:flex;gap:9px;font-size:.81rem;color:rgba(255,255,255,.48);margin-bottom:9px;align-items:flex-start}
+.f-contact-row span:first-child{flex-shrink:0;color:var(--amber)}
+.f-contact-row a{color:rgba(255,255,255,.48);text-decoration:none;transition:color .2s}
+.f-contact-row a:hover{color:var(--amber)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding-top:22px;border-top:1px solid rgba(255,255,255,.07);font-size:.76rem;color:rgba(255,255,255,.3)}
+
+/* ── SCROLL REVEAL ── */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .62s ease,transform .62s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:1100px){
+  nav,section,#map,footer,.partner-top{padding-left:30px;padding-right:30px}
+  #hero{padding:100px 30px 60px}
+  .trust-bar{padding:13px 30px}
+  .partner-cards .pc{padding:32px 24px}
+}
+@media(max-width:900px){
+  .nav-links{display:none}
+  #hero{grid-template-columns:1fr}
+  .hero-right{display:none}
+  .hero-stats{max-width:100%}
+  .aud-grid{grid-template-columns:1fr}
+  .aud-card:nth-child(2){border-left:none;border-top:1px solid rgba(255,255,255,.08)}
+  .aud-card:nth-child(4){border-left:none}
+  .cat-grid,.books-grid,.testi-grid{grid-template-columns:1fr 1fr}
+  .about-grid,.hours-grid{grid-template-columns:1fr;gap:40px}
+  .partner-top .pt-inner{flex-direction:column}
+  .partner-cards{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .footer-bottom{flex-direction:column;gap:6px;text-align:center}
+  .map-bar{flex-direction:column;align-items:flex-start}
+  .trust-bar{gap:20px}
+}
+@media(max-width:580px){
+  .cat-grid,.books-grid,.testi-grid,.pillars{grid-template-columns:1fr}
+  .hero-stats{flex-direction:column;border:none;gap:0}
+  .hstat{border-right:none;border-bottom:1px solid rgba(245,166,35,.18)}
+}
+</style>
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<nav id="topnav">
+  <a class="nav-logo" onclick="scrollTo('hero')">
+    <div class="nav-logo-icon">📚</div>
+    <span class="nav-logo-text">JVM <span>Traders</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a onclick="scrollTo('audiences')">Who We Serve</a></li>
+    <li><a onclick="scrollTo('categories')">Categories</a></li>
+    <li><a onclick="scrollTo('partnership')">B2B / B2C</a></li>
+    <li><a onclick="scrollTo('about')">About</a></li>
+    <li><a onclick="scrollTo('map')">Find Us</a></li>
+    <li><a onclick="scrollTo('hours')">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a class="nav-phone" href="tel:07781911458">📞 07781 911 458</a>
+    <button class="btn-nav" onclick="scrollTo('partnership')">Partner With Us</button>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section id="hero">
+  <div class="hero-bg-circle1"></div>
+  <div class="hero-bg-circle2"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-left">
+    <div class="hero-badge"><span class="badge-dot"></span>Trusted in Siwan, Bihar — Since 20+ Years</div>
+    <h1 class="hero-title">
+      Siwan's Premier<br>
+      <span class="amber">Book Supplier</span><br>
+      <span class="muted">Wholesale &amp; Retail</span>
+    </h1>
+    <p class="hero-sub">
+      From a single student to a school ordering for hundreds — <strong>JVM Traders</strong> is your most reliable source for books and stationery in Bihar. We serve <strong>B2B &amp; B2C both.</strong>
+    </p>
+    <div class="hero-ctas">
+      <button class="btn-hero-primary" onclick="scrollTo('partnership')">🤝 Partner / Bulk Orders</button>
+      <button class="btn-hero-secondary" onclick="scrollTo('categories')">Browse Categories</button>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><div class="hstat-num">20+</div><div class="hstat-label">Years Active</div></div>
+      <div class="hstat"><div class="hstat-num">6+</div><div class="hstat-label">Categories</div></div>
+      <div class="hstat"><div class="hstat-num">B2B</div><div class="hstat-label">&amp; B2C</div></div>
+      <div class="hstat"><div class="hstat-num">📦</div><div class="hstat-label">Bulk Supply</div></div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-cards-wrap">
+      <div class="hvc hvc1"><div class="hvc-ico">📘</div><div class="hvc-cat">Competitive Exam</div><div class="hvc-name">UPSC &amp; BPSC Guides</div></div>
+      <div class="hvc hvc2"><div class="hvc-ico">🙏</div><div class="hvc-cat">Devotional</div><div class="hvc-name">Ramcharitmanas &amp; more</div></div>
+      <div class="hvc hvc3"><div class="hvc-ico">🎒</div><div class="hvc-cat">School Books</div><div class="hvc-name">NCERT · CBSE · BSEB</div></div>
+      <div class="hvc-float">📦 Bulk Orders<small>Schools · Colleges · Shops</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRUST BAR ── -->
+<div class="trust-bar">
+  <div class="trust-item">🏫 Schools &amp; Colleges</div>
+  <div class="trust-item">🏪 Small Bookshops</div>
+  <div class="trust-item">📦 Wholesale Traders</div>
+  <div class="trust-item">👤 Individual Buyers</div>
+  <div class="trust-item">🤝 B2B &amp; B2C Both</div>
+  <div class="trust-item">📍 Siwan, Bihar 841226</div>
+</div>
+
+<!-- ── WHO WE SERVE ── -->
+<section id="audiences" style="padding:86px 60px">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow" style="color:var(--amber2)">Who We Serve</div>
+      <h2 class="sec" style="color:var(--white)">One Supplier.<br><em>Every Kind of Customer.</em></h2>
+      <p class="lead" style="color:var(--slate)">Whether you're a student buying one book or a school ordering thousands — JVM Traders has the stock, experience and prices to serve you right.</p>
+    </div>
+    <div class="aud-grid reveal">
+      <div class="aud-card">
+        <div class="aud-ico">🏫</div>
+        <div class="aud-title">Schools &amp; Colleges</div>
+        <p class="aud-desc">We supply entire academic year textbooks in bulk for schools, colleges, coaching institutes and educational trusts across Bihar. Special institutional pricing, reliable delivery and guaranteed stock.</p>
+        <span class="aud-tag">📦 Bulk Supply Available</span>
+      </div>
+      <div class="aud-card">
+        <div class="aud-ico">🏪</div>
+        <div class="aud-title">Small Shops &amp; Local Traders</div>
+        <p class="aud-desc">Running a small bookshop or selling books locally? Buy from JVM Traders at wholesale rates and resell in your area. We help you build your inventory profitably with competitive trade pricing.</p>
+        <span class="aud-tag">💰 Wholesale / Reseller Pricing</span>
+      </div>
+      <div class="aud-card">
+        <div class="aud-ico">🧑‍💼</div>
+        <div class="aud-title">Individual Resellers</div>
+        <p class="aud-desc">Want to buy books in quantity and sell them yourself — in your village, town or market? We provide stock at rates that let you earn a healthy margin while serving your local community.</p>
+        <span class="aud-tag">🤝 Trade Partner Program</span>
+      </div>
+      <div class="aud-card">
+        <div class="aud-ico">👨‍🎓</div>
+        <div class="aud-title">Students &amp; Retail Buyers</div>
+        <p class="aud-desc">Walk in and find every book you need — school textbooks, NCERT, competitive exam guides, devotional books, children's stories, novels and quality stationery. Always stocked, always fairly priced.</p>
+        <span class="aud-tag">📚 Retail — Walk-In Welcome</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CATEGORIES ── -->
+<section id="categories">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">What We Stock</div>
+      <h2 class="sec">Our <em>Book Categories</em></h2>
+      <p class="lead">From first-grade textbooks to national competitive exams, from scripture to story — all under one roof in Siwan.</p>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card reveal">
+        <div class="cat-ico">🎒</div>
+        <div class="cat-name">School &amp; Academic</div>
+        <p class="cat-desc">NCERT, CBSE, ICSE, BSEB state board textbooks and reference guides for all classes — nursery to Class XII. Bulk supply for schools available.</p>
+      </div>
+      <div class="cat-card reveal">
+        <div class="cat-ico">🏆</div>
+        <div class="cat-name">Competitive Exams</div>
+        <p class="cat-desc">UPSC, BPSC, SSC, Railway, Banking, JEE, NEET — complete study material, practice papers and test series for every major exam.</p>
+      </div>
+      <div class="cat-card reveal">
+        <div class="cat-ico">🙏</div>
+        <div class="cat-name">Devotional Books</div>
+        <p class="cat-desc">Ramcharitmanas, Bhagavad Gita, religious scriptures, spiritual literature and devotional texts in Hindi and regional languages.</p>
+      </div>
+      <div class="cat-card reveal">
+        <div class="cat-ico">🧒</div>
+        <div class="cat-name">Children's Books</div>
+        <p class="cat-desc">Picture books, moral stories, activity books, comics and early learning material to inspire and educate young minds.</p>
+      </div>
+      <div class="cat-card reveal">
+        <div class="cat-ico">📖</div>
+        <div class="cat-name">Novels &amp; Literature</div>
+        <p class="cat-desc">Classic Hindi &amp; English literature, bestselling fiction, regional novels, poetry collections and contemporary bestsellers.</p>
+      </div>
+      <div class="cat-card reveal">
+        <div class="cat-ico">✏️</div>
+        <div class="cat-name">Stationery &amp; Supplies</div>
+        <p class="cat-desc">Quality pens, notebooks, geometry sets, art supplies, files, registers and all essential stationery for school, college and office.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PARTNERSHIP ── -->
+<div id="partnership">
+  <div class="partner-top">
+    <div class="pt-inner">
+      <div class="pt-content reveal">
+        <div class="eyebrow" style="color:var(--amber2)">B2B &amp; B2C — We Do Both</div>
+        <h2 class="sec" style="color:var(--white)">We Supply Books to Schools,<br>Colleges &amp; Shops.<br><em>Connect With Us.</em></h2>
+        <p class="lead">
+          JVM Traders is not just a retail bookshop — we are a <strong style="color:var(--amber2)">wholesale book supplier</strong> for the entire Siwan region. Whether you are a school principal ordering for 500 students, a small bookshop owner looking to restock, or an individual who wants to sell books locally — <strong style="color:var(--amber2)">we are your supply partner.</strong>
+        </p>
+      </div>
+      <div class="pt-cta-card reveal">
+        <div class="ptc-label">Call for Bulk Enquiries</div>
+        <a class="ptc-phone" href="tel:07781911458">07781 911 458</a>
+        <div class="ptc-sub">Mon–Sat: 7:00 AM – 8:00 PM<br>Sunday: 8:00 AM – 5:00 PM</div>
+        <a class="ptc-btn" href="tel:07781911458">📞 Call Now to Connect</a>
+        <div class="ptc-addr">📍 Krishna Compound, Station Road<br>Near Krishna Cinema, Siwan — 841226</div>
+      </div>
+    </div>
+  </div>
+  <div class="partner-cards">
+    <div class="pc reveal">
+      <div class="pc-n">01</div>
+      <div class="pc-ico">🏫</div>
+      <div class="pc-title">Schools &amp; Colleges</div>
+      <p class="pc-desc">We supply complete annual textbook sets for educational institutions at bulk pricing. Share your booklist and we'll have everything ready.</p>
+      <ul class="pc-list">
+        <li>All boards — CBSE, ICSE, BSEB, NCERT</li>
+        <li>Class Nursery to Class XII and beyond</li>
+        <li>Bulk invoice &amp; institutional billing</li>
+        <li>Consistent year-on-year supply</li>
+      </ul>
+    </div>
+    <div class="pc reveal">
+      <div class="pc-n">02</div>
+      <div class="pc-ico">🏪</div>
+      <div class="pc-title">Small Shops &amp; Resellers</div>
+      <p class="pc-desc">Own a bookshop or sell books in your town? Buy stock from us at trade/wholesale rates and earn a margin reselling locally.</p>
+      <ul class="pc-list">
+        <li>Wholesale pricing for trade partners</li>
+        <li>Minimum order flexibility</li>
+        <li>Wide range — all categories available</li>
+        <li>Grow your local book business with us</li>
+      </ul>
+    </div>
+    <div class="pc reveal">
+      <div class="pc-n">03</div>
+      <div class="pc-ico">👤</div>
+      <div class="pc-title">Individual &amp; Retail Buyers</div>
+      <p class="pc-desc">Walk into our store any day of the week and find every book you need — fairly priced with friendly expert guidance.</p>
+      <ul class="pc-list">
+        <li>Open 7 days a week</li>
+        <li>Students, parents &amp; readers welcome</li>
+        <li>Expert advice on book selection</li>
+        <li>Stationery &amp; supplies also available</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ── BOOKS ── -->
+<section id="books">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Hand-Picked Titles</div>
+      <h2 class="sec">Featured <em>Books</em></h2>
+      <p class="lead">A sample from our shelves — we stock thousands more across all categories.</p>
+    </div>
+    <div class="books-grid">
+      <div class="book-card reveal"><div class="book-cover bc1"><div class="bk-badge">Bestseller</div>📘</div><div class="book-info"><div class="book-cat">Competitive Exam</div><div class="book-title">Indian Polity — UPSC CSE</div><div class="book-author">M. Laxmikanth</div><div class="book-price">₹ 650</div></div></div>
+      <div class="book-card reveal"><div class="book-cover bc2"><div class="bk-badge">Devotional</div>🙏</div><div class="book-info"><div class="book-cat">Devotional</div><div class="book-title">Ramcharitmanas — रामचरितमानस</div><div class="book-author">Goswami Tulsidas</div><div class="book-price">₹ 220</div></div></div>
+      <div class="book-card reveal"><div class="book-cover bc3"><div class="bk-badge">Popular</div>🧒</div><div class="book-info"><div class="book-cat">Children's Books</div><div class="book-title">Panchatantra Stories (Illustrated)</div><div class="book-author">Vishnu Sharma</div><div class="book-price">₹ 150</div></div></div>
+      <div class="book-card reveal"><div class="book-cover bc4"><div class="bk-badge">Trending</div>📙</div><div class="book-info"><div class="book-cat">Competitive Exam</div><div class="book-title">Quantitative Aptitude for SSC &amp; Banking</div><div class="book-author">R.S. Aggarwal</div><div class="book-price">₹ 520</div></div></div>
+      <div class="book-card reveal"><div class="book-cover bc5"><div class="bk-badge">Classic</div>📕</div><div class="book-info"><div class="book-cat">Novel &amp; Literature</div><div class="book-title">Godan — गोदान</div><div class="book-author">Munshi Premchand</div><div class="book-price">₹ 180</div></div></div>
+      <div class="book-card reveal"><div class="book-cover bc6"><div class="bk-badge">New Arrival</div>📗</div><div class="book-info"><div class="book-cat">School &amp; Academic</div><div class="book-title">Mathematics Class XII — NCERT</div><div class="book-author">NCERT Publication</div><div class="book-price">₹ 95</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── ABOUT ── -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-vis reveal">
+        <div class="about-box">📚</div>
+        <div class="about-badge"><div class="ab-num">20+</div><div class="ab-label">Years Serving Siwan</div></div>
+      </div>
+      <div class="reveal">
+        <div class="eyebrow">Our Story</div>
+        <h2 class="sec">Siwan's Most Trusted<br><em>Book House</em></h2>
+        <p class="about-text">For over two decades, JVM Traders has been at the heart of education and reading in Siwan, Bihar. Located at Krishna Compound, Station Road — right beside Krishna Cinema — we have served thousands of students, parents, schools and traders since we first opened.</p>
+        <p class="about-text">Today we are more than a bookshop. We are a wholesale book supplier, a retail destination, a partner to schools and colleges, and a supplier to small shops and individual resellers. <strong>B2B and B2C — we serve them both with equal commitment.</strong></p>
+        <div class="pillars">
+          <div class="pillar"><div class="p-ico">🎯</div><div class="p-title">Right Selection</div><p class="p-text">All categories — school, exam, devotional, children's, fiction, stationery.</p></div>
+          <div class="pillar"><div class="p-ico">💰</div><div class="p-title">Best Prices</div><p class="p-text">Retail rates for individuals, wholesale rates for trade &amp; institutions.</p></div>
+          <div class="pillar"><div class="p-ico">📦</div><div class="p-title">Bulk Supply</div><p class="p-text">Large quantity orders fulfilled for schools, colleges and resellers.</p></div>
+          <div class="pillar"><div class="p-ico">🤝</div><div class="p-title">Trusted Partner</div><p class="p-text">20+ years — the region's go-to book supply partner.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TESTIMONIALS ── -->
+<section id="testimonials">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center;margin-bottom:44px">
+      <div class="eyebrow" style="justify-content:center;color:var(--amber2)"><span style="display:none"></span>What People Say</div>
+      <h2 class="sec" style="color:var(--white)">Trusted by <em>Students, Schools &amp; Traders</em></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal"><div class="stars">★★★★★</div><div class="testi-qmark">"</div><p class="testi-text">Our school has ordered all textbooks from JVM Traders for 8 years. Always on time, correct stock, and the best trade pricing in Siwan. A truly reliable and professional supply partner.</p><div class="testi-author"><div class="testi-av">S</div><div><div class="testi-name">Sunil Mishra</div><div class="testi-role">Principal, Siwan Public School</div></div></div></div>
+      <div class="testi-card reveal"><div class="stars">★★★★★</div><div class="testi-qmark">"</div><p class="testi-text">I run a small book stall and buy all my stock from JVM Traders. The wholesale rates are excellent and they always have full inventory. My business has grown thanks to this partnership.</p><div class="testi-author"><div class="testi-av">M</div><div><div class="testi-name">Manoj Yadav</div><div class="testi-role">Local Book Trader, Siwan District</div></div></div></div>
+      <div class="testi-card reveal"><div class="stars">★★★★★</div><div class="testi-qmark">"</div><p class="testi-text">I bought all my BPSC preparation material from JVM Traders. Amazing selection, knowledgeable staff, fair prices. Cleared my exam on the first attempt — this shop was key to my success!</p><div class="testi-author"><div class="testi-av">P</div><div><div class="testi-name">Priya Singh</div><div class="testi-role">BPSC Officer, Bihar</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── HOURS + CONTACT ── -->
+<section id="hours">
+  <div class="wrap">
+    <div class="hours-grid">
+      <div class="reveal">
+        <div class="eyebrow">Opening Hours</div>
+        <h2 class="sec">We're Open<br><em>7 Days a Week</em></h2>
+        <p class="lead">Visit us at Krishna Compound, Station Road, near Krishna Cinema, Siwan, Bihar.</p>
+        <div class="hours-table" style="margin-top:24px">
+          <div class="h-row"><span class="h-day">Monday</span><span class="h-time">7:00 AM – 8:00 PM</span></div>
+          <div class="h-row"><span class="h-day">Tuesday</span><span class="h-time">7:00 AM – 8:00 PM</span></div>
+          <div class="h-row"><span class="h-day">Wednesday</span><span class="h-time">7:00 AM – 8:00 PM</span></div>
+          <div class="h-row"><span class="h-day">Thursday</span><span class="h-time">7:00 AM – 8:00 PM</span></div>
+          <div class="h-row today"><span class="h-day">Friday <span class="today-pill">Today</span></span><span class="h-time">7:00 AM – 8:00 PM</span></div>
+          <div class="h-row"><span class="h-day">Saturday</span><span class="h-time">7:00 AM – 8:00 PM</span></div>
+          <div class="h-row"><span class="h-day">Sunday</span><span class="h-time">8:00 AM – 5:00 PM</span></div>
+        </div>
+        <div class="hours-note">
+          <strong>📦 Bulk / Institutional Orders:</strong> Please call <strong>07781 911 458</strong> before visiting so we can prepare your order and ensure full stock availability.
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="call-box">
+          <div class="cb-label">Call Us Directly</div>
+          <a class="cb-phone" href="tel:07781911458">07781 911 458</a>
+          <p class="cb-sub">For bulk orders, trade enquiries, school &amp; college supply — call us and we'll guide you through the entire process.</p>
+          <a class="cb-cta" href="tel:07781911458">📞 Call Now</a>
+          <div class="cb-addr">
+            <span>📍 Address</span><br>
+            Krishna Compound, Station Road<br>
+            Near Krishna Cinema, Siwan, Bihar — 841226<br><br>
+            <span>📌 Plus Code:</span> 6984+RX Siwan, Bihar<br><br>
+            🗺️ <a href="https://maps.app.goo.gl/eprgxLd4hwVNPV9p6" target="_blank" rel="noopener">Open in Google Maps →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── MAP ── -->
+<section id="map">
+  <div class="map-head reveal">
+    <div class="eyebrow">Find Our Shop</div>
+    <h2 class="sec">We're at <em>Station Road, Siwan</em></h2>
+    <p>Krishna Compound, Near Krishna Cinema — Easy to find, easy to reach</p>
+  </div>
+  <div class="map-container reveal">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3584.104988538025!2d84.35490317526565!3d26.217000276842913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3992fd9c0e98b945%3A0x80981390036c7e8f!2sJVM%20Traders!5e0!3m2!1sen!2sin!4v1741200000000!5m2!1sen!2sin"
+      width="100%" height="440"
+      style="border:0;display:block"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"
+      title="JVM Traders — Krishna Compound, Station Road, Siwan Bihar">
+    </iframe>
+    <div class="map-bar">
+      <div class="mbar-item">📍 <strong>Address:</strong> Krishna Compound, Station Road, Near Krishna Cinema, Siwan — 841226</div>
+      <div class="mbar-item">📞 <strong>Phone:</strong> 07781 911 458</div>
+      <div class="mbar-item">📌 <strong>Plus Code:</strong> 6984+RX Siwan</div>
+      <a class="mbar-btn" href="https://maps.app.goo.gl/eprgxLd4hwVNPV9p6" target="_blank" rel="noopener">🗺️ Open Google Maps</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand-name">JVM Traders</div>
+        <div class="f-brand-tag">Books · Stationery · Wholesale Supply — Since 20+ Years</div>
+        <p class="f-brand-desc">Siwan's most trusted wholesale book supplier and retail bookstore. We serve schools, colleges, small shops, resellers and individual customers. B2B and B2C — both. Krishna Compound, Station Road, Siwan, Bihar.</p>
+      </div>
+      <div>
+        <div class="f-col-title">Quick Links</div>
+        <ul class="f-links">
+          <li><a onclick="scrollTo('audiences')">Who We Serve</a></li>
+          <li><a onclick="scrollTo('categories')">Book Categories</a></li>
+          <li><a onclick="scrollTo('partnership')">B2B / B2C Supply</a></li>
+          <li><a onclick="scrollTo('about')">About Us</a></li>
+          <li><a onclick="scrollTo('testimonials')">Reviews</a></li>
+          <li><a onclick="scrollTo('map')">Find Us on Map</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="f-col-title">Categories</div>
+        <ul class="f-links">
+          <li><a onclick="scrollTo('categories')">School &amp; Academic</a></li>
+          <li><a onclick="scrollTo('categories')">Competitive Exams</a></li>
+          <li><a onclick="scrollTo('categories')">Devotional Books</a></li>
+          <li><a onclick="scrollTo('categories')">Children's Books</a></li>
+          <li><a onclick="scrollTo('categories')">Novels &amp; Literature</a></li>
+          <li><a onclick="scrollTo('categories')">Stationery &amp; Supplies</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="f-col-title">Contact Us</div>
+        <div class="f-contact-row"><span>📍</span><span>Krishna Compound, Station Road, Near Krishna Cinema, Siwan — Bihar 841226</span></div>
+        <div class="f-contact-row"><span>📞</span><span><a href="tel:07781911458">07781 911 458</a></span></div>
+        <div class="f-contact-row"><span>🕐</span><span>Mon–Sat: 7:00 AM – 8:00 PM<br>Sunday: 8:00 AM – 5:00 PM</span></div>
+        <div class="f-contact-row"><span>📌</span><span>6984+RX Siwan, Bihar</span></div>
+        <div class="f-contact-row"><span>🗺️</span><span><a href="https://maps.app.goo.gl/eprgxLd4hwVNPV9p6" target="_blank" rel="noopener">View on Google Maps →</a></span></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 JVM Traders, Siwan, Bihar — All rights reserved.</span>
+      <span>B2B &amp; B2C Book Supplier · Wholesale · Retail · 20+ Years of Trust</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Smooth scroll function — works in all environments including hosted files
+function scrollTo(id) {
+  var el = document.getElementById(id);
+  if (!el) return;
+  var top = el.getBoundingClientRect().top + window.pageYOffset - 68;
+  window.scrollTo({ top: top, behavior: 'smooth' });
+}
+
+// Scroll reveal
+var reveals = document.querySelectorAll('.reveal');
+var obs = new IntersectionObserver(function(entries) {
+  entries.forEach(function(e, i) {
+    if (e.isIntersecting) {
+      setTimeout(function() { e.target.classList.add('visible'); }, i * 65);
+      obs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.07 });
+reveals.forEach(function(el) { obs.observe(el); });
+
+// Nav active highlight on scroll
+var allSections = document.querySelectorAll('section[id], div[id]');
+var navAnchors = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', function() {
+  var current = '';
+  allSections.forEach(function(s) {
+    if (window.pageYOffset >= s.offsetTop - 80) current = s.id;
+  });
+  navAnchors.forEach(function(a) {
+    var href = a.getAttribute('onclick') || '';
+    var active = href.indexOf("'" + current + "'") !== -1;
+    a.style.color = active ? 'var(--amber)' : '';
+    a.style.borderColor = active ? 'var(--amber)' : 'transparent';
+  });
+});
+
+// Auto-detect today and highlight correct day
+var days = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+var today = days[new Date().getDay()];
+document.querySelectorAll('.h-day').forEach(function(el) {
+  var text = el.textContent.trim().split(' ')[0];
+  if (text === today) {
+    el.closest('.h-row').classList.add('today');
+  } else {
+    el.closest('.h-row').classList.remove('today');
+  }
+});
+</script>
+</body>
+</html>
